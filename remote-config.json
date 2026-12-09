@@ -1,9 +1,9 @@
 {
   "_comment": "إعدادات A-Maps عن بُعد — عدّل هذا الملف على GitHub وكل التطبيقات تتبعه خلال 10 دقائق بدون تحديث",
-  "latest": "2.0.0",
+  "latest": "2.0.1",
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.0/A-Maps.apk",
-  "notes": "A-Maps 2.0.1: التحديثات صارت مثل A-Live TV — بطاقة فوق، زر يمتلئ مثل الماء بالنسبة ثم ✓، تحديث الواجهة الفوري يطلع بنفس البطاقة، نسخ التجربة للمطوّر",
+  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.1/A-Maps.apk",
+  "notes": "A-Maps 2.0.1: رقم النسخة بإعدادات التحديث يُقرأ من build.gradle تلقائياً",
   "notice": "",
   "endpoints": {
     "tiles": "https://tiles.openfreemap.org/planet",
@@ -36,14 +36,14 @@
   "rollout": 100,
   "paused": false,
   "pending": {
-    "latest": "2.0.0",
+    "latest": "2.0.1",
     "latestCode": 21,
-    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.0/A-Maps.apk",
-    "notes": "A-Maps 2.0.1: التحديثات صارت مثل A-Live TV — بطاقة فوق، زر يمتلئ مثل الماء بالنسبة ثم ✓، تحديث الواجهة الفوري يطلع بنفس البطاقة، نسخ التجربة للمطوّر"
+    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.1/A-Maps.apk",
+    "notes": "A-Maps 2.0.1: رقم النسخة بإعدادات التحديث يُقرأ من build.gradle تلقائياً"
   },
   "web": {
-    "v": 6,
+    "v": 7,
     "minCode": 21,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.0/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.1/web.zip"
   }
 }
