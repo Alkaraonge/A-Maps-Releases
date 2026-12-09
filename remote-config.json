@@ -33,17 +33,17 @@
     "updated": "2026-11-22T08:00:00Z"
   },
   "latestCode": 20,
+  "rollout": 100,
+  "paused": false,
   "pending": {
     "latest": "2.0.0",
     "latestCode": 20,
     "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.0/A-Maps.apk",
     "notes": "إصلاح فحص مفتاح التوقيع بالبناء"
   },
-  "rollout": 100,
-  "paused": false,
   "web": {
-    "v": 3,
+    "v": 4,
     "minCode": 20,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.0/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-4/web.zip"
   }
 }
