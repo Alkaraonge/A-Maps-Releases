@@ -3,7 +3,7 @@
   "latest": "2.0.0",
   "minVersion": "1.0.0",
   "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.0/A-Maps.apk",
-  "notes": "إصلاح فحص مفتاح التوقيع بالبناء",
+  "notes": "A-Maps 2.0.1: التحديثات صارت مثل A-Live TV — بطاقة فوق، زر يمتلئ مثل الماء بالنسبة ثم ✓، تحديث الواجهة الفوري يطلع بنفس البطاقة، نسخ التجربة للمطوّر",
   "notice": "",
   "endpoints": {
     "tiles": "https://tiles.openfreemap.org/planet",
@@ -32,18 +32,18 @@
     },
     "updated": "2026-11-22T08:00:00Z"
   },
-  "latestCode": 20,
+  "latestCode": 21,
   "rollout": 100,
   "paused": false,
   "pending": {
     "latest": "2.0.0",
-    "latestCode": 20,
+    "latestCode": 21,
     "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.0/A-Maps.apk",
-    "notes": "إصلاح فحص مفتاح التوقيع بالبناء"
+    "notes": "A-Maps 2.0.1: التحديثات صارت مثل A-Live TV — بطاقة فوق، زر يمتلئ مثل الماء بالنسبة ثم ✓، تحديث الواجهة الفوري يطلع بنفس البطاقة، نسخ التجربة للمطوّر"
   },
   "web": {
-    "v": 4,
-    "minCode": 20,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-4/web.zip"
+    "v": 6,
+    "minCode": 21,
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.0/web.zip"
   }
 }
