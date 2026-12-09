@@ -1,0 +1,36 @@
+{
+  "_comment": "إعدادات A-Maps عن بُعد — عدّل هذا الملف على GitHub وكل التطبيقات تتبعه خلال 10 دقائق بدون تحديث",
+  "latest": "2.0.0",
+  "minVersion": "1.0.0",
+  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/latest/download/A-Maps.apk",
+  "notes": "A-Maps 2.0: تصميم جديد كلياً — أبيض وبسيط، شريط بحث وحساب بالأعلى، شريط سفلي (استكشف، انطلق، المحفوظة، ساهم، المزيد)، شاشة ملاحة خضراء واضحة.",
+  "notice": "",
+  "endpoints": {
+    "tiles": "https://tiles.openfreemap.org/planet",
+    "glyphs": "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
+    "routing": [
+      "https://router.project-osrm.org/route/v1/driving/",
+      "https://routing.openstreetmap.de/routed-car/route/v1/driving/"
+    ],
+    "geocoder": [
+      "https://nominatim.openstreetmap.org/"
+    ],
+    "overpass": [
+      "https://overpass-api.de/api/interpreter",
+      "https://overpass.kumi.systems/api/interpreter",
+      "https://overpass.private.coffee/api/interpreter",
+      "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+    ]
+  },
+  "followUrl": "https://alkaraonge.github.io/A-Maps-Releases/follow.html",
+  "usd": {
+    "_comment": "سعر الدولار: market = دينار لكل 100 دولار حسب المدينة، official = السعر الرسمي للدولار الواحد. عدّل الأرقام وحدّث updated",
+    "official": 1520,
+    "market": {
+      "baghdad": 170000,
+      "erbil": 170000
+    },
+    "updated": "2026-11-22T08:00:00Z"
+  },
+  "latestCode": 20
+}
