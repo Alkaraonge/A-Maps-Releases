@@ -2,8 +2,8 @@
   "_comment": "إعدادات A-Maps عن بُعد — عدّل هذا الملف على GitHub وكل التطبيقات تتبعه خلال 10 دقائق بدون تحديث",
   "latest": "2.0.0",
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/latest/download/A-Maps.apk",
-  "notes": "A-Maps 2.0: تصميم جديد كلياً — أبيض وبسيط، شريط بحث وحساب بالأعلى، شريط سفلي (استكشف، انطلق، المحفوظة، ساهم، المزيد)، شاشة ملاحة خضراء واضحة.",
+  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.0/A-Maps.apk",
+  "notes": "إصلاح فحص مفتاح التوقيع بالبناء",
   "notice": "",
   "endpoints": {
     "tiles": "https://tiles.openfreemap.org/planet",
@@ -32,5 +32,18 @@
     },
     "updated": "2026-11-22T08:00:00Z"
   },
-  "latestCode": 20
+  "latestCode": 20,
+  "pending": {
+    "latest": "2.0.0",
+    "latestCode": 20,
+    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.0/A-Maps.apk",
+    "notes": "إصلاح فحص مفتاح التوقيع بالبناء"
+  },
+  "rollout": 100,
+  "paused": false,
+  "web": {
+    "v": 3,
+    "minCode": 20,
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.0/web.zip"
+  }
 }

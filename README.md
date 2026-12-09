@@ -1,5 +1,7 @@
-# A-Maps — الإصدارات
+# A-Maps
 
-تطبيق خرائط وملاحة — © 2026 أحمد عبد الكريم.
+تطبيق ملاحة عربي لأندرويد — تطوير **أحمد عبد الكريم**.
 
-حمّل آخر نسخة: [A-Maps.apk](https://github.com/Alkaraonge/A-Maps-Releases/releases/latest/download/A-Maps.apk)
+⬇️ [تنزيل آخر نسخة رسمية](https://github.com/Alkaraonge/A-Maps-Releases/releases/latest/download/A-Maps.apk)
+
+© 2026 أحمد عبد الكريم — جميع الحقوق محفوظة.
