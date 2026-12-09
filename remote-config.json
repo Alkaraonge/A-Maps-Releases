@@ -42,8 +42,8 @@
     "notes": "A-Maps 2.0.2: دبوس 📌 بالضغط المطوّل (مشاركة، اتجاهات، حفظ، بلاغ)، سهم بالاتجاه مثل ويز، السهم على الشارع بالملاحة، إصلاح تجمّد التحميل"
   },
   "web": {
-    "v": 8,
+    "v": 9,
     "minCode": 22,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.2/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-9/web.zip"
   }
 }
