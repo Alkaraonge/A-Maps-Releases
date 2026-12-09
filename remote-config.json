@@ -1,9 +1,9 @@
 {
   "_comment": "إعدادات A-Maps عن بُعد — عدّل هذا الملف على GitHub وكل التطبيقات تتبعه خلال 10 دقائق بدون تحديث",
-  "latest": "2.0.1",
+  "latest": "2.0.2",
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.1/A-Maps.apk",
-  "notes": "A-Maps 2.0.1: رقم النسخة بإعدادات التحديث يُقرأ من build.gradle تلقائياً",
+  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.2/A-Maps.apk",
+  "notes": "A-Maps 2.0.2: دبوس 📌 بالضغط المطوّل (مشاركة، اتجاهات، حفظ، بلاغ)، سهم بالاتجاه مثل ويز، السهم على الشارع بالملاحة، إصلاح تجمّد التحميل",
   "notice": "",
   "endpoints": {
     "tiles": "https://tiles.openfreemap.org/planet",
@@ -32,18 +32,18 @@
     },
     "updated": "2026-11-22T08:00:00Z"
   },
-  "latestCode": 21,
+  "latestCode": 22,
   "rollout": 100,
   "paused": false,
   "pending": {
-    "latest": "2.0.1",
-    "latestCode": 21,
-    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.1/A-Maps.apk",
-    "notes": "A-Maps 2.0.1: رقم النسخة بإعدادات التحديث يُقرأ من build.gradle تلقائياً"
+    "latest": "2.0.2",
+    "latestCode": 22,
+    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.2/A-Maps.apk",
+    "notes": "A-Maps 2.0.2: دبوس 📌 بالضغط المطوّل (مشاركة، اتجاهات، حفظ، بلاغ)، سهم بالاتجاه مثل ويز، السهم على الشارع بالملاحة، إصلاح تجمّد التحميل"
   },
   "web": {
-    "v": 7,
-    "minCode": 21,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.1/web.zip"
+    "v": 8,
+    "minCode": 22,
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.2/web.zip"
   }
 }
