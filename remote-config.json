@@ -1,9 +1,9 @@
 {
   "_comment": "إعدادات A-Maps عن بُعد — عدّل هذا الملف على GitHub وكل التطبيقات تتبعه خلال 10 دقائق بدون تحديث",
-  "latest": "2.0.2",
+  "latest": "2.0.3",
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.2/A-Maps.apk",
-  "notes": "A-Maps 2.0.2: دبوس 📌 بالضغط المطوّل (مشاركة، اتجاهات، حفظ، بلاغ)، سهم بالاتجاه مثل ويز، السهم على الشارع بالملاحة، إصلاح تجمّد التحميل",
+  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.3/A-Maps.apk",
+  "notes": "A-Maps 2.0.3: الأيقونة الجديدة، المناطق الممنوعة على السيارات (ترخيص أو مشي)، إصلاح انتقال علامات الكاميرات، حد السرعة للشارع اللي أنت عليه، بطاقة الرحلة بالتصميم الجديد",
   "notice": "",
   "endpoints": {
     "tiles": "https://tiles.openfreemap.org/planet",
@@ -32,18 +32,18 @@
     },
     "updated": "2026-11-22T08:00:00Z"
   },
-  "latestCode": 22,
+  "latestCode": 23,
   "rollout": 100,
   "paused": false,
   "pending": {
-    "latest": "2.0.2",
-    "latestCode": 22,
-    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.2/A-Maps.apk",
-    "notes": "A-Maps 2.0.2: دبوس 📌 بالضغط المطوّل (مشاركة، اتجاهات، حفظ، بلاغ)، سهم بالاتجاه مثل ويز، السهم على الشارع بالملاحة، إصلاح تجمّد التحميل"
+    "latest": "2.0.3",
+    "latestCode": 23,
+    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.3/A-Maps.apk",
+    "notes": "A-Maps 2.0.3: الأيقونة الجديدة، المناطق الممنوعة على السيارات (ترخيص أو مشي)، إصلاح انتقال علامات الكاميرات، حد السرعة للشارع اللي أنت عليه، بطاقة الرحلة بالتصميم الجديد"
   },
   "web": {
-    "v": 9,
-    "minCode": 22,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-9/web.zip"
+    "v": 10,
+    "minCode": 23,
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.3/web.zip"
   }
 }
