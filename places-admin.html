@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>A-Maps — إدارة الأماكن المضافة</title>
+<!-- © 2026 أحمد عبد الكريم -->
+<style>
+  :root{--bg:#f8f9fa;--card:#fff;--ink:#202124;--sub:#5f6368;--line:#e3e5e8;--acc:#1a73e8;--bad:#d93025;--ok:#188038}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,"Segoe UI",Tahoma,sans-serif}
+  header{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;z-index:2}
+  h1{font-size:17px;margin:0 0 0 auto}
+  input,select,button{font:inherit;border-radius:10px;border:1px solid var(--line);padding:8px 12px;background:#fff;color:var(--ink)}
+  button{cursor:pointer;background:var(--acc);color:#fff;border:0;font-weight:600}
+  button.ghost{background:#fff;color:var(--acc);border:1px solid var(--line)}
+  button.red{background:var(--bad)}button.ok{background:var(--ok)}
+  main{max-width:820px;margin:0 auto;padding:14px}
+  .row{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .row.hid{border-color:#f5c2bd;background:#fdf3f2}
+  .name{font-weight:700;font-size:16px;flex:1 1 220px}
+  .meta{color:var(--sub);font-size:13px;width:100%}
+  .tag{display:inline-block;border-radius:8px;padding:1px 8px;font-size:12px;background:#e8f0fe;color:#1967d2;margin-inline-start:6px}
+  .tag.bad{background:#fce8e6;color:var(--bad)}
+  #msg{color:var(--sub);text-align:center;padding:30px}
+  a{color:var(--acc)}
+</style>
+</head>
+<body>
+<header>
+  <h1>إدارة الأماكن المضافة — A-Maps</h1>
+  <input id="tok" type="password" placeholder="مفتاح الإدارة" autocomplete="off" style="width:220px">
+  <select id="flt"><option value="1">المبلّغ عنها والمخفية</option><option value="0">كل الأماكن</option></select>
+  <button id="load">عرض</button>
+  <button id="out" class="ghost">خروج</button>
+</header>
+<main><div id="list"></div><div id="msg">اكتب مفتاح الإدارة واضغط عرض.</div></main>
+<script>
+(function () {
+  const SB = 'https://zvpsqtojebktrhrfsbgg.supabase.co', KEY = 'sb_publishable_fuKYMjMaAeTyc16FVsF2hQ_RXALq8Ik';
+  const CAT = { place: 'مكان', shop: 'محل', food: 'مطعم', fuel: 'محطة', health: 'صحي', street: 'اسم شارع', home: 'بيت', other: 'أخرى' };
+  const $ = (s) => document.querySelector(s), esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const tok = $('#tok'); try { tok.value = sessionStorage.getItem('am_admin') || ''; } catch (e) { }
+  async function rpc(fn, args) {
+    const r = await fetch(SB + '/rest/v1/rpc/' + fn, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(args) });
+    const tx = await r.text(); if (!r.ok) throw new Error(/denied/.test(tx) ? 'denied' : 'net ' + r.status); return tx ? JSON.parse(tx) : null;
+  }
+  async function load() {
+    const t = tok.value.trim(); if (!t) { $('#msg').textContent = 'اكتب مفتاح الإدارة أولاً.'; return; }
+    try { sessionStorage.setItem('am_admin', t); } catch (e) { }
+    $('#msg').textContent = 'جاري التحميل…'; $('#list').innerHTML = '';
+    try {
+      const rows = await rpc('admin_places', { token: t, only_flagged: $('#flt').value === '1' });
+      $('#msg').textContent = rows.length ? rows.length + ' مكان' : 'ماكو شي هنا ✓';
+      $('#list').innerHTML = rows.map(r => '<div class="row' + (r.hidden ? ' hid' : '') + '" data-id="' + r.id + '"><span class="name">' + esc(r.name) +
+        '<span class="tag">' + esc(CAT[r.cat] || r.cat) + '</span>' + (r.flags ? '<span class="tag bad">' + r.flags + ' بلاغ</span>' : '') + (r.hidden ? '<span class="tag bad">مخفي</span>' : '') + '</span>' +
+        '<a target="_blank" rel="noopener" href="https://www.google.com/maps?q=' + r.lat + ',' + r.lng + '">الموقع</a>' +
+        (r.hidden ? '<button class="ok" data-a="show">أرجعه</button>' : '<button class="ghost" data-a="hide">اخفيه</button>') +
+        '<button class="red" data-a="delete">احذف</button><div class="meta">#' + r.id + ' · ' + new Date(r.created_at).toLocaleString('ar-IQ') + '</div></div>').join('');
+    } catch (e) { $('#msg').textContent = e.message === 'denied' ? 'المفتاح غلط.' : 'ما گدرت أتصل — تأكد من الإنترنت.'; }
+  }
+  $('#list').addEventListener('click', async (e) => {
+    const b = e.target.closest('button[data-a]'); if (!b) return;
+    const row = b.closest('.row'), a = b.dataset.a;
+    if (a === 'delete' && !confirm('تحذفه نهائياً؟')) return;
+    b.disabled = true;
+    try { await rpc('admin_place_set', { token: tok.value.trim(), pid: +row.dataset.id, act: a }); load(); } catch (err) { b.disabled = false; alert('ما نجح: ' + err.message); }
+  });
+  $('#load').onclick = load; tok.addEventListener('keydown', e => { if (e.key === 'Enter') load(); });
+  $('#out').onclick = () => { try { sessionStorage.removeItem('am_admin'); } catch (e) { } tok.value = ''; $('#list').innerHTML = ''; $('#msg').textContent = 'تم الخروج.'; };
+  if (tok.value) load();
+})();
+</script>
+</body>
+</html>
