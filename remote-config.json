@@ -42,8 +42,8 @@
     "notes": "A-Maps 2.0.3: الأيقونة الجديدة، المناطق الممنوعة على السيارات (ترخيص أو مشي)، إصلاح انتقال علامات الكاميرات، حد السرعة للشارع اللي أنت عليه، بطاقة الرحلة بالتصميم الجديد"
   },
   "web": {
-    "v": 11,
+    "v": 12,
     "minCode": 23,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-11/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-12/web.zip"
   }
 }
