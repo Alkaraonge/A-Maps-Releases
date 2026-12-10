@@ -1,9 +1,9 @@
 {
   "_comment": "إعدادات A-Maps عن بُعد — عدّل هذا الملف على GitHub وكل التطبيقات تتبعه خلال 10 دقائق بدون تحديث",
-  "latest": "2.0.3",
+  "latest": "2.0.4",
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.3/A-Maps.apk",
-  "notes": "A-Maps 2.0.3: الأيقونة الجديدة، المناطق الممنوعة على السيارات (ترخيص أو مشي)، إصلاح انتقال علامات الكاميرات، حد السرعة للشارع اللي أنت عليه، بطاقة الرحلة بالتصميم الجديد",
+  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.4/A-Maps.apk",
+  "notes": "A-Maps 2.0.4: الكاميرات المتنقلة تنتهي بعد 6 ساعات، فتح التطبيق بدون شاشة سوداء",
   "notice": "",
   "endpoints": {
     "tiles": "https://tiles.openfreemap.org/planet",
@@ -32,18 +32,18 @@
     },
     "updated": "2026-11-22T08:00:00Z"
   },
-  "latestCode": 23,
+  "latestCode": 24,
   "rollout": 100,
   "paused": false,
   "pending": {
-    "latest": "2.0.3",
-    "latestCode": 23,
-    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.3/A-Maps.apk",
-    "notes": "A-Maps 2.0.3: الأيقونة الجديدة، المناطق الممنوعة على السيارات (ترخيص أو مشي)، إصلاح انتقال علامات الكاميرات، حد السرعة للشارع اللي أنت عليه، بطاقة الرحلة بالتصميم الجديد"
+    "latest": "2.0.4",
+    "latestCode": 24,
+    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.4/A-Maps.apk",
+    "notes": "A-Maps 2.0.4: الكاميرات المتنقلة تنتهي بعد 6 ساعات، فتح التطبيق بدون شاشة سوداء"
   },
   "web": {
-    "v": 13,
-    "minCode": 23,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-13/web.zip"
+    "v": 14,
+    "minCode": 24,
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.4/web.zip"
   }
 }
