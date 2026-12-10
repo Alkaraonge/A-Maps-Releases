@@ -1,9 +1,9 @@
 {
   "_comment": "إعدادات A-Maps عن بُعد — عدّل هذا الملف على GitHub وكل التطبيقات تتبعه خلال 10 دقائق بدون تحديث",
-  "latest": "2.0.4",
+  "latest": "2.0.5",
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.4/A-Maps.apk",
-  "notes": "A-Maps 2.0.4: الكاميرات المتنقلة تنتهي بعد 6 ساعات، فتح التطبيق بدون شاشة سوداء",
+  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.5/A-Maps.apk",
+  "notes": "2.0.5: الخريطة تتحدث تلقائياً لأحدث بيانات، إضافة/تصحيح أسماء",
   "notice": "",
   "endpoints": {
     "tiles": "https://tiles.openfreemap.org/planet",
@@ -32,18 +32,18 @@
     },
     "updated": "2026-11-22T08:00:00Z"
   },
-  "latestCode": 24,
+  "latestCode": 25,
   "rollout": 100,
   "paused": false,
   "pending": {
-    "latest": "2.0.4",
-    "latestCode": 24,
-    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.4/A-Maps.apk",
-    "notes": "A-Maps 2.0.4: الكاميرات المتنقلة تنتهي بعد 6 ساعات، فتح التطبيق بدون شاشة سوداء"
+    "latest": "2.0.5",
+    "latestCode": 25,
+    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.5/A-Maps.apk",
+    "notes": "2.0.5: الخريطة تتحدث تلقائياً لأحدث بيانات، إضافة/تصحيح أسماء"
   },
   "web": {
-    "v": 14,
-    "minCode": 24,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.4/web.zip"
+    "v": 15,
+    "minCode": 25,
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.5/web.zip"
   }
 }
