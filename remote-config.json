@@ -1,9 +1,9 @@
 {
   "_comment": "إعدادات A-Maps عن بُعد — عدّل هذا الملف على GitHub وكل التطبيقات تتبعه خلال 10 دقائق بدون تحديث",
-  "latest": "2.0.5",
+  "latest": "2.0.6",
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.5/A-Maps.apk",
-  "notes": "2.0.5: الخريطة تتحدث تلقائياً لأحدث بيانات، إضافة/تصحيح أسماء",
+  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.6/A-Maps.apk",
+  "notes": "2.0.6: كل الإصلاحات الأخيرة داخل التطبيق، التحديثات توصل أسرع",
   "notice": "",
   "endpoints": {
     "tiles": "https://tiles.openfreemap.org/planet",
@@ -41,18 +41,18 @@
     ],
     "auto": true
   },
-  "latestCode": 25,
+  "latestCode": 26,
   "rollout": 100,
   "paused": false,
   "pending": {
-    "latest": "2.0.5",
-    "latestCode": 25,
-    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.5/A-Maps.apk",
-    "notes": "2.0.5: الخريطة تتحدث تلقائياً لأحدث بيانات، إضافة/تصحيح أسماء"
+    "latest": "2.0.6",
+    "latestCode": 26,
+    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.6/A-Maps.apk",
+    "notes": "2.0.6: كل الإصلاحات الأخيرة داخل التطبيق، التحديثات توصل أسرع"
   },
   "web": {
-    "v": 20,
-    "minCode": 25,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-20/web.zip"
+    "v": 21,
+    "minCode": 24,
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.6/web.zip"
   }
 }
