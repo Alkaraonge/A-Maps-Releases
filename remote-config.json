@@ -51,8 +51,8 @@
     "notes": "2.0.5: الخريطة تتحدث تلقائياً لأحدث بيانات، إضافة/تصحيح أسماء"
   },
   "web": {
-    "v": 19,
+    "v": 20,
     "minCode": 25,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-19/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-20/web.zip"
   }
 }
