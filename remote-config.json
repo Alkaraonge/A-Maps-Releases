@@ -27,14 +27,14 @@
     "_comment": "سعر الدولار: market = دينار لكل 100 دولار حسب المدينة، official = السعر الرسمي للدولار الواحد. عدّل الأرقام وحدّث updated",
     "official": 1520,
     "market": {
-      "baghdad": 168100,
-      "erbil": 168100
+      "baghdad": 168200,
+      "erbil": 168300
     },
-    "updated": "2026-12-17T07:58:52Z",
-    "baghdadSell": 168500,
-    "baghdadBuy": 167500,
-    "erbilSell": 168100,
-    "erbilBuy": 168000,
+    "updated": "2026-12-17T14:25:10Z",
+    "baghdadSell": 168750,
+    "baghdadBuy": 167750,
+    "erbilSell": 168300,
+    "erbilBuy": 168200,
     "sources": [
       "شفق نيوز",
       "شفق نيوز (عربي)"
