@@ -51,8 +51,8 @@
     "notes": "2.0.7: تحديث الواجهة يتنزل عند الضغط على تحقق ويبين السبب إذا فشل، شاشات السيارة"
   },
   "web": {
-    "v": 24,
+    "v": 25,
     "minCode": 24,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.7/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-25/web.zip"
   }
 }
