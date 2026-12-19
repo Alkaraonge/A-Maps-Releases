@@ -1,9 +1,9 @@
 {
   "_comment": "إعدادات A-Maps عن بُعد — عدّل هذا الملف على GitHub وكل التطبيقات تتبعه خلال 10 دقائق بدون تحديث",
-  "latest": "2.0.8",
+  "latest": "2.0.9",
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.8/A-Maps.apk",
-  "notes": "2.0.8: التحديث على شاشات BYD بدون صفحة صلاحية التثبيت",
+  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.9/A-Maps.apk",
+  "notes": "2.0.9: نسخة مفحوصة لشاشات BYD، تحديث تلقائي كل 30 دقيقة، تطبيق تحديث الواجهة فوراً إذا الخريطة متعطلة",
   "notice": "",
   "endpoints": {
     "tiles": "https://tiles.openfreemap.org/planet",
@@ -41,18 +41,18 @@
     ],
     "auto": true
   },
-  "latestCode": 28,
+  "latestCode": 29,
   "rollout": 100,
   "paused": false,
   "pending": {
-    "latest": "2.0.8",
-    "latestCode": 28,
-    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.8/A-Maps.apk",
-    "notes": "2.0.8: التحديث على شاشات BYD بدون صفحة صلاحية التثبيت"
+    "latest": "2.0.9",
+    "latestCode": 29,
+    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.9/A-Maps.apk",
+    "notes": "2.0.9: نسخة مفحوصة لشاشات BYD، تحديث تلقائي كل 30 دقيقة، تطبيق تحديث الواجهة فوراً إذا الخريطة متعطلة"
   },
   "web": {
-    "v": 27,
+    "v": 28,
     "minCode": 24,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-27/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.9/web.zip"
   }
 }
