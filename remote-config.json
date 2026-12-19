@@ -51,8 +51,8 @@
     "notes": "2.0.8: التحديث على شاشات BYD بدون صفحة صلاحية التثبيت"
   },
   "web": {
-    "v": 26,
+    "v": 27,
     "minCode": 24,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.0.8/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-27/web.zip"
   }
 }
