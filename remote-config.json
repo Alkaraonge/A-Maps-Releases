@@ -51,8 +51,8 @@
     "notes": "2.1.0: توافق شاشات BYD القديمة (محرك محوّل + مكمّلات)، targetSdk 33، إرسال سبب العطل تلقائياً"
   },
   "web": {
-    "v": 29,
+    "v": 31,
     "minCode": 24,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.1.0/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-31/web.zip"
   }
 }
