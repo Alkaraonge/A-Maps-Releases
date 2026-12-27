@@ -51,8 +51,8 @@
     "notes": "2.1.1: الموقع يشتغل على شاشات BYD بدون خدمات Google (GPS الجهاز نفسه)"
   },
   "web": {
-    "v": 33,
+    "v": 34,
     "minCode": 24,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.1.1/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-34/web.zip"
   }
 }
