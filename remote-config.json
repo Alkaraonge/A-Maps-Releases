@@ -1,9 +1,9 @@
 {
   "_comment": "إعدادات A-Maps عن بُعد — عدّل هذا الملف على GitHub وكل التطبيقات تتبعه خلال 10 دقائق بدون تحديث",
-  "latest": "2.1.0",
+  "latest": "2.1.1",
   "minVersion": "1.0.0",
-  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.1.0/A-Maps.apk",
-  "notes": "2.1.0: توافق شاشات BYD القديمة (محرك محوّل + مكمّلات)، targetSdk 33، إرسال سبب العطل تلقائياً",
+  "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.1.1/A-Maps.apk",
+  "notes": "2.1.1: الموقع يشتغل على شاشات BYD بدون خدمات Google (GPS الجهاز نفسه)",
   "notice": "",
   "endpoints": {
     "tiles": "https://tiles.openfreemap.org/planet",
@@ -41,18 +41,18 @@
     ],
     "auto": true
   },
-  "latestCode": 30,
+  "latestCode": 31,
   "rollout": 100,
   "paused": false,
   "pending": {
-    "latest": "2.1.0",
-    "latestCode": 30,
-    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.1.0/A-Maps.apk",
-    "notes": "2.1.0: توافق شاشات BYD القديمة (محرك محوّل + مكمّلات)، targetSdk 33، إرسال سبب العطل تلقائياً"
+    "latest": "2.1.1",
+    "latestCode": 31,
+    "apk": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.1.1/A-Maps.apk",
+    "notes": "2.1.1: الموقع يشتغل على شاشات BYD بدون خدمات Google (GPS الجهاز نفسه)"
   },
   "web": {
-    "v": 32,
+    "v": 33,
     "minCode": 24,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-32/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.1.1/web.zip"
   }
 }
