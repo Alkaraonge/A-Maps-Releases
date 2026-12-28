@@ -51,8 +51,8 @@
     "notes": "2.1.2: نتائج الفحص العميق — صفحة السماح بالتثبيت على أندرويد 11+، رسالة واضحة إذا الشبكة بلا إنترنت، نصوص ناقصة"
   },
   "web": {
-    "v": 36,
+    "v": 37,
     "minCode": 24,
-    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/v2.1.2/web.zip"
+    "url": "https://github.com/Alkaraonge/A-Maps-Releases/releases/download/web-37/web.zip"
   }
 }
